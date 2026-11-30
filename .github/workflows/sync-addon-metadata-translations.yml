@@ -2,7 +2,7 @@ name: Sync addon metadata translations
 
 on:
   push:
-    branches: [ Piers ]
+    branches: [ Piers, Q ]
     paths:
       - '**addon.xml.in'
       - '**resource.language.**strings.po'
